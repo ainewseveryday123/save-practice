@@ -1,0 +1,3 @@
+裝好 Claude Code
+開好 GitHub 帳號
+存第一個版本
